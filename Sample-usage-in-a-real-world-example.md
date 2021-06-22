@@ -1,4 +1,4 @@
-Here we generate a CSV file from a 834 Eligibility file. This successfully parsed 300K lines in about 5 minutes.
+Here we generate a CSV file from a 834 Eligibility file. This successfully parsed 300K lines in about 2.5 minutes.
 
 ```
   def convert
