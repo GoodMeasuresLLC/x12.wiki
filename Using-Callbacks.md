@@ -7,7 +7,7 @@ Example using:
 ```
 require 'ruby-prof';require 'x12';
 parser = X12::Parser.new('834.xml');
-parser.parse('834', File.read("my/large/Enroll834.txt"), "R2100") do |record|
+parser.parse('834', File.read("my/large/Enroll834.txt"), "R2000") do |record|
   puts "first name = #{record.NM1.NameFirst}, last name = #{record.NM1.NameLastOrOrganizationName}"
   ... process my record
 end
