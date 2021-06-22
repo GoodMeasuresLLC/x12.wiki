@@ -7,7 +7,7 @@ You want this version if you work for a living and have production sized files. 
 This gem is a version of the many X12 parsing and generation gems that were forked from an original perl implementation about a decade or so ago. Those interested in reading the complete provenance of this gem can find it [somewhere in here](https://github.com/search?q=x12+ruby).
 
 # why this version?
-This version differs from all of those fairly useless ports in that it can actually handle large files - I'm using it to handle EDI 834 file of ~300K eligibility records. 
+This version differs from all of those fairly useless ports in that it can actually handle large files - I'm using it to handle an EDI 834 file of ~310K eligibility records. 
 
 For the record, I tried using [stupidedi](https://github.com/irobayna/stupidedi) first. It was performant on ~300 records, but couldn't parse 300K records - it consumed more than 20GB and 24 hours before I had to kill the process, never finishing.
 
