@@ -14,6 +14,7 @@ For the record, I tried using [stupidedi](https://github.com/irobayna/stupidedi)
 As you can tell from my fairly messy commit history, three major improvements were made.
 
 * Use a string compare before invoking a regex match. Regex compares that fail were surprisingly expensive.
+* pays attention to the "max=nnn" parameter and doesn't attempt to parse more after nnn records are found.
 * convert tail-recursion to iteration, otherwise you run out of stack after about 4000 records
 * add an option to process a completed record via a callback, which if you do that the gem can throw out the record and reclaim the memory. (Otherwise, the gem builds up about 12GB of memory on 9000 records).
 
